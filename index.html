@@ -65,13 +65,58 @@ p{margin:8px 0}
 .game-desc{font-size:.91rem;line-height:1.65;color:#555;margin:15px 0 22px;max-width:360px}
 .open-link{margin-top:auto;align-self:flex-start;text-decoration:none;color:var(--ink);font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;border-bottom:2px solid var(--accent);padding-bottom:5px}
 .open-link span{font-size:1rem;margin-left:8px}
-.about-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,30vw);gap:36px;align-items:start}
-.about-copy{font-size:.98rem;color:#454545}
-.about-copy p{margin:0 0 15px}
-.about-copy em{color:var(--ink)}
-.about-photo-wrap{border:1px solid var(--line);padding:9px;background:#fffefa;position:relative; border-radius:20px; margin: 0}
-.about-photo-wrap:before{content:"";position:absolute;inset:5px;border:1px solid #e7e0d2;border-radius:16px; overflow:hidden;pointer-events:none}
-.about-photo{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:var(--paper)}
+.about-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 240px;
+  gap:24px;
+  align-items:start;
+}
+
+.about-copy{
+  min-width:0;
+  font-size:.98rem;
+  color:#454545;
+}
+
+.about-copy p{
+  margin:0 0 15px;
+}
+
+.about-copy em{
+  color:var(--ink);
+}
+
+.about-photo-wrap{
+  width:100%;
+  max-width:240px;
+  min-width:0;
+  box-sizing:border-box;
+  border:1px solid var(--line);
+  padding:9px;
+  background:#fffefa;
+  position:relative;
+  border-radius:20px;
+  margin:0;
+  justify-self:end;
+}
+
+.about-photo-wrap:before{
+  content:"";
+  position:absolute;
+  inset:5px;
+  border:1px solid #e7e0d2;
+  border-radius:16px;
+  pointer-events:none;
+}
+
+.about-photo{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto;
+  object-fit:contain;
+  background:var(--paper);
+}
 .photo-caption{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;text-align:center;color:var(--muted);font-weight:900;padding:9px 2px 1px}
 .edition-note{margin-top:21px;padding:16px 18px;background:#f7f1df;border-left:5px solid var(--yellow);font-size:.88rem;color:#4e4e4e}
 .edition-note strong{color:var(--ink)}
