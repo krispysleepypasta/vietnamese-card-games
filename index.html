@@ -53,11 +53,11 @@ h2{font-size:2rem;margin:0}
 h3{font-size:1.4rem;margin:0 0 8px}
 p{margin:8px 0}
 .collection-note{font-size:.78rem;color:var(--muted);font-weight:700;letter-spacing:.05em;margin-left:auto;text-align:right}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.game-card{position:relative;min-height:305px;padding: 12px 26px 26px;;border:1px solid var(--line);background:#fffefa;display:flex;flex-direction:column;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.game-card{position:relative;min-height:305px;padding: 6px 26px 26px;;border:1px solid var(--line);background:#fffefa;display:flex;flex-direction:column;overflow:hidden;transition:transform .2s,box-shadow .2s}
 .game-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #17171712}
 .game-card:before{content:"";position:absolute;left:0;top:0;width:5px;height:100%;background:var(--accent)}
-.game-card.phom{--accent:var(--red)}.game-card.tan{--accent:var(--blue)}
+.game-card.phom{--accent:var(--red)}.game-card.tan{--accent:var(--blue)}.game-card.tien-len{--accent:var(--yellow)}
 .game-number{font-size:.7rem;letter-spacing:.14em;font-weight:900;color:var(--muted)}
 .title-art{margin:17px 0 3px;min-height:50px}
 .title-art img{display:block;height:clamp(34px,8vw,49px);max-width:100%;width:auto;object-fit:contain;object-position:left center}
@@ -116,18 +116,24 @@ p{margin:8px 0}
         <span class="collection-note">MORE COMING SOON. EVENTUALLY.</span>
       </div>
       <div class="cards">
-        <article class="game-card phom">
+        <article class="game-card phom"><a href="phom_vietnamese_rummy_rulebook.html" style="text-decoration:none">
           <h3 class="title-art"><img src="phom-title.webp" alt="Phỏm"></h3>
           <div class="game-subtitle">Vietnamese Rummy</div>
           <p class="game-desc">Build combinations, read the table, and keep your unmatched cards in check. A light-hearted game of luck, matches, and calculations.</p>
           <a class="open-link" href="phom_vietnamese_rummy_rulebook.html">Explore the rules <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="game-card tan">
+        </a></article>
+        <article class="game-card tan"><a href="tan_vietnamese_attack_card_game.html" style="text-decoration:none">
           <h3 class="title-art"><img src="tan-title.webp" alt="Tấn"></h3>
           <div class="game-subtitle">The Attack Card Game</div>
           <p class="game-desc">One attacks. Everyone piles on. One has to survive. A lively battle of attacks, defence, and getting rid of every last card.</p>
           <a class="open-link" href="tan_vietnamese_attack_card_game.html">Explore the rules <span aria-hidden="true">↗</span></a>
-        </article>
+        </a></article>
+        <article class="game-card tien-len"><a href="tien-len.html" style="text-decoration:none">
+          <h3 class="title-art"><img src="tien-len-title.webp" alt="Tiến Lên"></h3>
+          <div class="game-subtitle">Northen-Style Climbing Card Game</div>
+          <p class="game-desc">A fast-paced shedding game where players take turns playing higher cards and combinations. Beginner-friendly yet competitive, with plenty of room for strategy.</p>
+          <a class="open-link" href="tien-len.html">Explore the rules <span aria-hidden="true">↗</span></a>
+        </a></article>
       </div>
     </section>
 
